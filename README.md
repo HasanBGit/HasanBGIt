@@ -94,6 +94,7 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 | **Synapse** | Technical platform for the Synapse community | [synapseksa.tech](https://synapseksa.tech/) |
 | **SMAIL** | Specialized Med AI Lab, linking Saudi students with mentors worldwide | [smail.org.sa](https://smail.org.sa/) |
 | **Sawb** | Flags cultural and ethical violations in Arabic LLM answers (0.96 macro F1) | [GitHub](https://github.com/HasanBGit/Sawb) |
+| **Quantum Water Game** | Free 3D browser game that teaches quantum computing (Grover's search) through desalination pump scheduling, in English and Arabic | [Play](https://hasanbgit.github.io/quantum-water-game-arcade/) |
 
 ---
 
