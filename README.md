@@ -90,6 +90,7 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 | **Asalah** | Ranks image models on how well they show Saudi culture | [asalah.ai](https://www.asalah.ai/) |
 | **Ask LuQua** | Agentic RAG assistant over Confluence and code, used by 130+ engineers | Internal (Lucidya) |
 | **Maw** | Tool-calling AI agent for recruiters | Internal (MawHub) |
+| **Tal Interviewer** | AI interviewer for candidates on MawHub | Internal (MawHub) |
 | **LucidFlow** | Engineering quality platform | Internal (Lucidya) |
 | **RDC UQU** | Website of the R&D Club, Umm Al-Qura University | [rdcuqu.club](https://rdcuqu.club/) |
 | **Synapse** | Technical platform for the Synapse community | [synapseksa.tech](https://synapseksa.tech/) |
