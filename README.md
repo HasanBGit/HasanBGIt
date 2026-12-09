@@ -52,6 +52,8 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 
 | Role | Organization | Period |
 |---|---|---|
+| Research Fellow | Fatima Fellowship | Dec 2026 – Present |
+| Research Fellow | SMAIL Fellowship | Nov 2026 – Present |
 | AI Engineer Intern | KACST | Aug 2026 – Present |
 | Research Team Lead, Board Member | NAMAA Community | Jan 2026 – Present |
 | Tech Lead (Acting) | MawHub | Oct 2026 – Present |
