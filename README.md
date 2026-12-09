@@ -55,14 +55,14 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 | Research Fellow | Fatima Fellowship | Dec 2026 – Present |
 | Research Fellow | SMAIL Fellowship | Nov 2026 – Present |
 | Tech Lead (Acting) | MawHub | Oct 2026 – Present |
-| AI Engineer | MawHub | Aug – Oct 2026 |
 | Researcher | ICAIRE | Oct 2026 – Present |
 | Research Team Lead, Board Member | NAMAA Community | Aug 2026 – Present |
-| AI Researcher | NAMAA Community | Jan – Aug 2026 |
 | AI Engineer Intern | KACST | Aug 2026 – Present |
+| AI Engineer | MawHub | Aug – Oct 2026 |
 | Research Fellow | King Khalid University | Jul – Sep 2026 |
 | Undergraduate Research Fellow | Alfaisal AI Center | Jun – Sep 2026 |
 | AI Infrastructure Trainee | SANI (Masar AI Infrastructure Program) | Jun – Aug 2026 |
+| AI Researcher | NAMAA Community | Jan – Aug 2026 |
 | AI Engineer Intern | Lucidya | Nov 2025 – Jun 2026 |
 | AI Engineer | Synapse | Oct 2025 – Mar 2026 |
 | Research Assistant | Umm Al-Qura University | Oct 2025 – May 2026 |
