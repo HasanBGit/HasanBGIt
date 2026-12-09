@@ -54,13 +54,12 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 |---|---|---|
 | AI Engineer Intern | KACST | Aug 2026 – Present |
 | Research Team Lead, Board Member | NAMAA Community | Jan 2026 – Present |
-| Tech Lead (Acting) | MawHub | Oct 2026 – Present |
-| AI Engineer | MawHub | Jun 2026 – Present |
+| Tech Lead (Acting), AI Engineer | MawHub | Jun 2026 – Present |
 | Researcher | ICAIRE | Oct 2026 – Present |
 | Undergraduate Research Fellow | Alfaisal AI Center | Jun – Sep 2026 |
 | Research Fellow | King Khalid University | Jul – Sep 2026 |
 | AI Infrastructure Trainee | SANI (Masar AI Infrastructure Program) | Jun – Aug 2026 |
-| AI Engineer Intern | Lucidya | Nov 2025 – May 2026 |
+| AI Engineer Intern | Lucidya | Nov 2025 – Jun 2026 |
 | AI Engineer | Synapse | Oct 2025 – Mar 2026 |
 | Research Assistant | Umm Al-Qura University | Oct 2025 – May 2026 |
 | Data Analyst Intern | Uptrail | Jul – Aug 2025 |
@@ -70,7 +69,10 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 - Built **Ask LuQua**, an agentic RAG assistant in production for 130+ engineers at Lucidya.
 - Built **Maw**, a tool-calling recruiter agent. Cut prompt size for long CVs by 56% with answer quality unchanged.
 - Led the NAMAA research team, which co-authored seven shared-task papers in 2026.
-- Lead seven interns as acting Tech Lead at MawHub: sprint planning, code review and deployments.
+- Lead eight interns as acting Tech Lead at MawHub: pull request approval, staging-to-production releases and the changelog.
+- Built the MawHub Talent pool: search over 530,000 CVs with no embeddings, nDCG@10 0.81, 1.4 s average search time.
+- Built a PII gateway that masks names, emails and phones before LLM calls (95.1% accuracy removing names on 500 CVs).
+- Selected as 1 of 60 from over 6,000 applicants to the SANI Masar AI Infrastructure Program; ran GPU workloads on Kubernetes.
 - Designed **Sarab**, an Arabic visual hallucination benchmark with 465 images and 5 diagnostic modes.
 
 ---
@@ -80,6 +82,7 @@ I'm a Software Engineering senior at **Umm Al-Qura University**. I build **LLM a
 | Product | What it does | Link |
 |---|---|---|
 | **Haakkim** | Public arena ranking Arabic LLMs by human votes | [haakkim.tech](https://haakkim.tech/) |
+| **WarfaRisk** | Warfarin dose predictor with a calibrated dose range and per-ancestry coverage check | [warfarisk.com](https://warfarisk.com/) |
 | **Asalah** | Ranks image models on how well they show Saudi culture | [asalah.ai](https://www.asalah.ai/) |
 | **Ask LuQua** | Agentic RAG assistant over Confluence and code, used by 130+ engineers | Internal (Lucidya) |
 | **Maw** | Tool-calling AI agent for recruiters | Internal (MawHub) |
